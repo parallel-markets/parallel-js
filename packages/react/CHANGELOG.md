@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.1.3 (2026-12-04)
+
+### Changed
+
+- Update dependency @parallelmarkets/vanilla to version 2.1.3
+
+### Enhancements
+
+- Upgraded development dependencies (Babel, ESLint, Jest, Rollup and its plugins, typescript-eslint v8, @types/node v24) and Node.js to 24.22.2. No changes to the public API.
+
 ## v2.1.2 (2024-10-10)
 
 ### Changed

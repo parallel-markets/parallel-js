@@ -1,5 +1,16 @@
 # Changelog
 
+## v3.0.0 (2026-12-07)
+
+### Changed
+
+- Version bumped to 3.0.0 to stay in lock-step with @parallelmarkets/react, which drops support for React 16 and 17. No changes to the public API of this package.
+
+### Enhancements
+
+- Upgraded Babel packages to their latest minor/patch versions
+- Bumped transitive dependencies (cross-spawn, http-proxy-middleware, terser, ws) to address security vulnerabilities
+
 ## v2.1.3 (2026-12-04)
 
 ### Enhancements

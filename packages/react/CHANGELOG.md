@@ -1,5 +1,15 @@
 # Changelog
 
+## v2.1.4 (2026-12-30)
+
+### Changed
+
+- Update dependency @parallelmarkets/vanilla to version 2.1.4
+
+### Enhancements
+
+- Upgraded @types/node to v26 and Node.js to 26.15.1. No changes to the public API.
+
 ## v2.1.3 (2026-12-04)
 
 ### Changed

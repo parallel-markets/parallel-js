@@ -1,5 +1,29 @@
 # Changelog
 
+## v3.0.0 (2026-12-30)
+
+### Breaking
+
+- React 16 and 17 are no longer supported. The `react` and `react-dom` peer dependency range is now `^18.0.0 || ^19.0.0`. Applications on React 16 or 17 should stay on v2.x.
+- The package is now built with the automatic JSX runtime and imports from `react/jsx-runtime`.
+
+### Added
+
+- Support for React 19
+
+### Changed
+
+- Update dependency @parallelmarkets/vanilla to version 3.0.0
+
+### Fixed
+
+- `getProfile` returned by `useParallel` now has a stable identity across renders. Previously a new function was created on every render, so using it as a `useEffect` dependency caused an infinite loop of `profile` requests
+
+### Enhancements
+
+- Replaced `babel-preset-react-app` with `@babel/preset-react` and `@babel/preset-typescript`, and upgraded Babel packages to their latest minor/patch versions
+- Bumped transitive dependencies (cross-spawn, http-proxy-middleware, terser, ws) to address security vulnerabilities
+
 ## v2.1.4 (2026-12-30)
 
 ### Changed

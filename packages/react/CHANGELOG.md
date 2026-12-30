@@ -15,6 +15,10 @@
 
 - Update dependency @parallelmarkets/vanilla to version 3.0.0
 
+### Fixed
+
+- `getProfile` returned by `useParallel` now has a stable identity across renders. Previously a new function was created on every render, so using it as a `useEffect` dependency caused an infinite loop of `profile` requests
+
 ### Enhancements
 
 - Replaced `babel-preset-react-app` with `@babel/preset-react` and `@babel/preset-typescript`, and upgraded Babel packages to their latest minor/patch versions

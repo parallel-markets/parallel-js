@@ -1,4 +1,4 @@
-import { type JSX, type PropsWithChildren, createContext, useContext, useEffect, useState } from 'react'
+import { type JSX, type PropsWithChildren, createContext, useCallback, useContext, useEffect, useState } from 'react'
 import ButtonImg from './medium-passport-button.svg'
 
 import { loadParallel } from '@parallelmarkets/vanilla'
@@ -57,6 +57,11 @@ export const useParallel = () => {
     }
   }, [parallel])
 
+  const getProfile = useCallback(
+    () => new Promise<ProfileApiResponse>((resolve, reject) => parallel?.getProfile(resolve, reject)),
+    [parallel],
+  )
+
   if (!isPromise(parallelPromise)) {
     console.warn('You must call loadParallel and place the result in a <ParallelProvider parallel={result}> wrapper')
     return {
@@ -85,7 +90,7 @@ export const useParallel = () => {
     parallel,
     error,
     loginStatus,
-    getProfile: () => new Promise<ProfileApiResponse>(parallel.getProfile),
+    getProfile,
     login: parallel.login,
     logout: parallel.logout,
   }

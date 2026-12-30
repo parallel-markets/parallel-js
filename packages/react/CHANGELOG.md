@@ -1,6 +1,6 @@
 # Changelog
 
-## v3.0.0 (2026-12-07)
+## v3.0.0 (2026-12-30)
 
 ### Breaking
 
@@ -19,6 +19,16 @@
 
 - Replaced `babel-preset-react-app` with `@babel/preset-react` and `@babel/preset-typescript`, and upgraded Babel packages to their latest minor/patch versions
 - Bumped transitive dependencies (cross-spawn, http-proxy-middleware, terser, ws) to address security vulnerabilities
+
+## v2.1.4 (2026-12-30)
+
+### Changed
+
+- Update dependency @parallelmarkets/vanilla to version 2.1.4
+
+### Enhancements
+
+- Upgraded @types/node to v26 and Node.js to 26.15.1. No changes to the public API.
 
 ## v2.1.3 (2026-12-04)
 
